@@ -1,8 +1,5 @@
 # Feature List
 
-<br />
-<br />
-
 ## Spots:
 - Any User can get a list of all spots.
 - A logged-in User can create a new Spot.
