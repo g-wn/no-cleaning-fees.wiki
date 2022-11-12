@@ -1,7 +1,5 @@
-Welcome to the NoCleaningFees wiki!
-<br />
-<br />
-[Feature List](https://github.com/g-wn/no-cleaning-fees/wiki/Feature-List)
-<br />
-<br />
-[API Documentation](https://github.com/g-wn/no-cleaning-fees/wiki/API-Documentation)
+# Welcome to the NoCleaningFees wiki!
+
+## NoCleaningFees is an AirBnB clone where the price you see is the price you pay. <br/><br/> There are no additional fees tacked on at checkout, ever!
+
+#### (In fact, you can't be charged anything, ever, because this site is fake and these spots are not actually for rent).
