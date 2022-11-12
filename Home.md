@@ -1,8 +1,6 @@
 # Welcome to the NoCleaningFees wiki!
 <br />
 <br />
-<br />
-<br />
 [Feature List]()
 <br />
 <br />
