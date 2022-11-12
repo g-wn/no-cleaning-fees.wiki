@@ -1,4 +1,4 @@
-# Welcome to the NoCleaningFees wiki!
+Welcome to the NoCleaningFees wiki!
 <br />
 <br />
 [Feature List]()
