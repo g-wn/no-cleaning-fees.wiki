@@ -1,5 +1,10 @@
 # Feature List
 
+## Users:
+- Any User with an account can log in with their correct email/username and password.
+- Any logged-in User can successfully log out of their session.
+- Any User can create a new account with a valid firstName, lastName, email, username, and password.
+
 ## Spots:
 - Any User can get a list of all spots.
 - A logged-in User can create a new Spot.
