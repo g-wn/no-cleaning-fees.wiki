@@ -6,7 +6,8 @@
 - Any User can create a new account with a valid firstName, lastName, email, username, and password.
 
 ## Spots:
-- Any User can get a list of all spots.
+- Any User can get a list of all Spots.
+- Any user can see the details of a Spot
 - A logged-in User can create a new Spot.
 - A logged-in User can edit/update a Spot that they own/created.
 - A logged-in User can delete a Spot that they own.
