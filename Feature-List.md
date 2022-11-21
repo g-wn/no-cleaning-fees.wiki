@@ -17,7 +17,6 @@
 ### Reviews:
 - Any User can see the reviews for a Spot.
 - A logged-in User can leave a review for a Spot that they do not own.
-- A logged-in User can edit/update a review that they created.
 - A logged-in User can delete a review that they created.
 
 ## Upcoming Features:
@@ -28,3 +27,7 @@
 - A logged-in User can edit/update a booking that they created.
 - A logged-in User can delete a booking that they created.
 - A logged-in User can delete a booking for a Spot that they own/created.
+
+### User Profile:
+- A logged-in User can access all information relevant to them (spots, reviews, bookings, starred places) from one centralized hub.
+- Update and delete functionality from the current User spots/User reviews modals will be ported to this page.
